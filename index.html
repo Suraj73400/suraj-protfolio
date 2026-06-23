@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Suraj - Python and Flutter Developer Portfolio. Passionate beginner developer building applications, solving problems, and designing cross-platform mobile apps and Python backend scripts.">
+    <meta name="keywords" content="Suraj, Developer Portfolio, Python Developer, Flutter Developer, Dart, Fresh Graduate Developer, Junior App Developer, Automation Scripting">
+    <meta name="author" content="Suraj">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Suraj | Python & Flutter Developer Portfolio">
+    <meta property="og:description" content="Passionate beginner developer building applications, solving problems, and continuously improving programming skills in Python and Flutter.">
+    <meta property="og:image" content="assets/portfolio_preview.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Suraj | Python & Flutter Developer Portfolio">
+    <meta property="twitter:description" content="Passionate beginner developer building applications, solving problems, and continuously improving programming skills in Python and Flutter.">
+
+    <title>Suraj | Python & Flutter Developer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Background Blobs -->
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="nav-logo">
+                <span class="logo-bracket">&lt;</span>suraj<span class="logo-accent">.dev</span><span class="logo-bracket">/&gt;</span>
+            </a>
+            
+            <!-- Desktop Nav -->
+            <nav class="nav-links">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <a href="#contact" class="btn btn-nav btn-gradient">Hire Me</a>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-toggle" aria-label="Toggle menu" id="mobile-toggle-btn">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Menu -->
+    <div class="mobile-menu" id="mobile-menu-overlay">
+        <nav class="mobile-nav-links">
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#skills" class="mobile-nav-link">Skills</a>
+            <a href="#projects" class="mobile-nav-link">Projects</a>
+            <a href="#services" class="mobile-nav-link">Services</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+            <a href="#contact" class="btn btn-gradient mobile-menu-btn">Hire Me</a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="section hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="status-badge">
+                        <span class="pulse-dot"></span>
+                        <span class="badge-text">Open for Projects & Internships</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I am <span class="gradient-text">Suraj</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I build with <span class="typewriter" id="typewriter-text"></span>
+                    </h2>
+                    <p class="hero-description">
+                        A passionate beginner developer specializing in <strong>Python</strong> backend automation and <strong>Flutter</strong> cross-platform mobile apps. Focused on solving real-world problems through clean code.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary btn-gradient">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                
+                <!-- Floating Tech Icons Visualizer -->
+                <div class="hero-visual">
+                    <div class="glow-ring"></div>
+                    <div class="tech-orbit">
+                        <div class="tech-icon flutter-icon" data-tooltip="Flutter">
+                            <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor">
+                                <path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.37zM6 15.7L2.3 19.4 14.314 24h7.37L9.7 12 6 15.7z"/>
+                            </svg>
+                        </div>
+                        <div class="tech-icon python-icon" data-tooltip="Python">
+                            <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor">
+                                <path d="M14.25.18c.9 0 1.66.73 1.66 1.65v2.77h-5.54c-.9 0-1.63.73-1.63 1.64v1.64h-3.7c-.9 0-1.64.73-1.64 1.63v4.62c0 .9.74 1.64 1.64 1.64h1.85v-1.85c0-1.25 1-2.25 2.25-2.25h5.54c.9 0 1.63-.74 1.63-1.64V4.6h1.85c.9 0 1.64-.74 1.64-1.64V1.1c0-.9-.74-1.64-1.64-1.64h-4.62c-.9 0-1.64.74-1.64 1.64v.1h1.85zm-8.3 8.3c.4 0 .7.3.7.73s-.3.74-.7.74c-.42 0-.74-.3-.74-.74s.3-.73.73-.73zM9.75 23.82c-.9 0-1.66-.73-1.66-1.65v-2.77h5.54c.9 0 1.63-.73 1.63-1.64v-1.64h3.7c.9 0 1.64-.73 1.64-1.63v-4.62c0-.9-.74-1.64-1.64-1.64h-1.85v1.85c0 1.25-1 2.25-2.25 2.25h-5.54c-.9 0-1.63.74-1.63 1.64v5.54H6.38c-.9 0-1.64.74-1.64 1.64V22.9c0 .9.74 1.64 1.64 1.64h4.62c.9 0 1.64-.74 1.64-1.64v-.1h-1.85zm8.3-8.3c.4 0 .7.3.7.73s-.3.74-.7.74c-.42 0-.74-.3-.74-.74s.3-.73.73-.73z"/>
+                            </svg>
+                        </div>
+                        <div class="tech-icon dart-icon" data-tooltip="Dart">
+                            <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor">
+                                <path d="M12 0L2.1 6.1v11.8L12 24l9.9-6.1V6.1L12 0zm7.7 16.4l-7.7 4.8-7.7-4.8V7.6l7.7-4.8 7.7 4.8v8.8z"/>
+                            </svg>
+                        </div>
+                        <div class="tech-icon git-icon" data-tooltip="Git">
+                            <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor">
+                                <path d="M23.277 11.761L12.239.722a1.665 1.665 0 0 0-2.355 0L.723 9.883a1.665 1.665 0 0 0 0 2.356l11.037 11.039a1.665 1.665 0 0 0 2.355 0l9.162-9.161a1.664 1.664 0 0 0 0-2.356zM17.242 13.91a2.127 2.127 0 1 1-1.748-2.483V8.892a2.127 2.127 0 1 1 1.748 0v2.535a2.127 2.127 0 0 1 0 2.483z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="floating-circle circle-1"></div>
+                    <div class="floating-circle circle-2"></div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll down">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="arrow-down"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get to know me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info">
+                        <h3>Who is Suraj?</h3>
+                        <p class="about-lead">I am a passionate beginner developer currently specializing in building elegant cross-platform mobile apps with Flutter and backend/automation architectures using Python.</p>
+                        <p>My journey in software engineering started with curiosity about how complex software works. Since then, I've dedicated myself to learning languages like Dart and Python, exploring how they connect front-end UI animations with powerful server-side integrations.</p>
+                        <p>I enjoy solving algorithmic challenges, automating repetitive tasks, and crafting seamless responsive design systems. My ultimate goal is to become a fully capable software engineer contributing to large-scale, innovative applications.</p>
+                        
+                        <div class="about-stats">
+                            <div class="stat-card">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">Dedication</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Mini Projects</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">24/7</span>
+                                <span class="stat-label">Learning Spirit</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Mock Code Editor -->
+                    <div class="about-editor glass-panel">
+                        <div class="editor-header">
+                            <div class="editor-buttons">
+                                <span class="editor-dot dot-close"></span>
+                                <span class="editor-dot dot-minimize"></span>
+                                <span class="editor-dot dot-expand"></span>
+                            </div>
+                            <div class="editor-tabs">
+                                <button class="editor-tab active" data-file="flutter">main.dart</button>
+                                <button class="editor-tab" data-file="python">developer.py</button>
+                            </div>
+                        </div>
+                        <div class="editor-body">
+                            <!-- Code Pane 1: Dart/Flutter -->
+                            <pre class="code-pane active" id="code-flutter"><code><span class="code-keyword">import</span> <span class="code-string">'package:flutter/material.dart'</span>;
+
+<span class="code-keyword">void</span> <span class="code-function">main</span>() {
+  <span class="code-keyword">runApp</span>(<span class="code-keyword">const</span> <span class="code-class">SurajPortfolio</span>());
+}
+
+<span class="code-keyword">class</span> <span class="code-class">Suraj</span> <span class="code-keyword">extends</span> <span class="code-class">Developer</span> {
+  <span class="code-keyword">final</span> <span class="code-class">String</span> name = <span class="code-string">"Suraj"</span>;
+  <span class="code-keyword">final</span> <span class="code-class">List</span>&lt;<span class="code-class">String</span>&gt; tech = [<span class="code-string">'Flutter'</span>, <span class="code-string">'Python'</span>];
+  
+  <span class="code-keyword">void</span> <span class="code-function">codeEveryday</span>() {
+    <span class="code-keyword">while</span> (<span class="code-keyword">true</span>) {
+      <span class="code-function">learnNewSkill</span>();
+      <span class="code-function">buildCoolApps</span>();
+      <span class="code-function">solveProblems</span>();
+    }
+  }
+}</code></pre>
+
+                            <!-- Code Pane 2: Python (Hidden by default) -->
+                            <pre class="code-pane" id="code-python"><code><span class="code-keyword">class</span> <span class="code-class">Developer</span>:
+    <span class="code-keyword">def</span> <span class="code-function">__init__</span>(<span class="code-keyword">self</span>):
+        <span class="code-keyword">self</span>.name = <span class="code-string">"Suraj"</span>
+        <span class="code-keyword">self</span>.type = <span class="code-string">"Passionate Fresher"</span>
+        <span class="code-keyword">self</span>.languages = [<span class="code-string">"Python"</span>, <span class="code-string">"Dart"</span>, <span class="code-string">"SQL"</span>]
+        <span class="code-keyword">self</span>.hobbies = [<span class="code-string">"Coding"</span>, <span class="code-string">"UI Designing"</span>, <span class="code-string">"Debugging"</span>]
+
+    <span class="code-keyword">def</span> <span class="code-function">get_profile</span>(<span class="code-keyword">self</span>):
+        <span class="code-keyword">return</span> {
+            <span class="code-string">"Goal"</span>: <span class="code-string">"Become a skilled Full-Stack Developer"</span>,
+            <span class="code-string">"Status"</span>: <span class="code-string">"Always learning and building"</span>,
+            <span class="code-string">"Ready_For"</span>: <span class="code-string">"Internships / Junior Roles"</span>
+        }
+
+suraj = Developer()
+print(f<span class="code-string">"Hello, I am {suraj.name}!"</span>)</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I work with</span>
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Mobile Development Card -->
+                    <div class="skill-category-card glass-panel" id="card-mobile">
+                        <div class="card-glow" style="background: radial-gradient(circle, rgba(0, 242, 254, 0.15) 0%, transparent 70%);"></div>
+                        <div class="skill-card-icon text-cyan">
+                            <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                                <path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/>
+                            </svg>
+                        </div>
+                        <h3>Mobile Development</h3>
+                        <p class="skill-card-description">Building high-performance, beautiful mobile apps targeting Android and iOS from a single codebase.</p>
+                        <ul class="skills-list">
+                            <li>
+                                <span class="skill-name">Flutter & Dart</span>
+                                <span class="skill-level">Intermediate</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">State Management (Provider)</span>
+                                <span class="skill-level">Beginner</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">Firebase Integration</span>
+                                <span class="skill-level">Beginner</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">Material Design / UI Layouts</span>
+                                <span class="skill-level">Intermediate</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Backend & Automation Card -->
+                    <div class="skill-category-card glass-panel" id="card-backend">
+                        <div class="card-glow" style="background: radial-gradient(circle, rgba(249, 212, 35, 0.15) 0%, transparent 70%);"></div>
+                        <div class="skill-card-icon text-yellow">
+                            <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 14H4v-4h11v4zm0-5H4V9h11v4zm5 5h-4V9h4v9z"/>
+                            </svg>
+                        </div>
+                        <h3>Backend & Scripting</h3>
+                        <p class="skill-card-description">Writing server-side logic, automation bots, web scrapers, and structuring databases with Python.</p>
+                        <ul class="skills-list">
+                            <li>
+                                <span class="skill-name">Python Programming</span>
+                                <span class="skill-level">Intermediate</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">FastAPI / Flask</span>
+                                <span class="skill-level">Beginner</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">Web Scraping (BeautifulSoup)</span>
+                                <span class="skill-level">Intermediate</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">SQL & Databases (SQLite)</span>
+                                <span class="skill-level">Beginner</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools & Platforms Card -->
+                    <div class="skill-category-card glass-panel" id="card-tools">
+                        <div class="card-glow" style="background: radial-gradient(circle, rgba(168, 85, 247, 0.15) 0%, transparent 70%);"></div>
+                        <div class="skill-card-icon text-purple">
+                            <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                                <path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.3C.5 6.7.9 9.8 2.9 11.8c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.1z"/>
+                            </svg>
+                        </div>
+                        <h3>Tools & Systems</h3>
+                        <p class="skill-card-description">Managing configurations, deployment environments, version tracking, and development environments.</p>
+                        <ul class="skills-list">
+                            <li>
+                                <span class="skill-name">Git & GitHub</span>
+                                <span class="skill-level">Intermediate</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">VS Code / Android Studio</span>
+                                <span class="skill-level">Advanced</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">Postman (API Testing)</span>
+                                <span class="skill-level">Beginner</span>
+                            </li>
+                            <li>
+                                <span class="skill-name">Windows & Bash Terminal</span>
+                                <span class="skill-level">Intermediate</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Showcase of my builds</span>
+                    <h2 class="section-title">Projects</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- Projects Filter Tags -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="flutter">Flutter Apps</button>
+                    <button class="filter-btn" data-filter="python">Python Scripts</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    
+                    <!-- Project 1: Flutter + FastAPI integration -->
+                    <div class="project-card glass-panel" data-category="flutter">
+                        <div class="project-img-container">
+                            <!-- High quality CSS drawing/gradient to represent Flutter phone mock -->
+                            <div class="project-mock flutter-mock">
+                                <div class="mock-phone">
+                                    <div class="phone-screen">
+                                        <div class="phone-app-bar">SyncTask</div>
+                                        <div class="phone-item completed">
+                                            <span class="checkbox-checked"></span>
+                                            <span>Build FastAPI backend</span>
+                                        </div>
+                                        <div class="phone-item">
+                                            <span class="checkbox-empty"></span>
+                                            <span>Connect Flutter REST API</span>
+                                        </div>
+                                        <div class="phone-item">
+                                            <span class="checkbox-empty"></span>
+                                            <span>Implement state patterns</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="project-badge">Integration</span>
+                        </div>
+                        <div class="project-details">
+                            <h3>SyncTask Mobile</h3>
+                            <p>A cross-platform Flutter application synced with a Python-based FastAPI server. Integrates task operations, local database caches, and RESTful communications.</p>
+                            <div class="project-tech-tags">
+                                <span>Flutter</span>
+                                <span>FastAPI</span>
+                                <span>Python</span>
+                                <span>Dart</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" class="project-link" aria-label="GitHub link">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                        <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                                    </svg>
+                                    <span>Code Source</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Python automation -->
+                    <div class="project-card glass-panel" data-category="python">
+                        <div class="project-img-container">
+                            <!-- High quality CSS console window -->
+                            <div class="project-mock python-mock">
+                                <div class="mock-console">
+                                    <div class="console-head">
+                                        <span>terminal - pyflow</span>
+                                    </div>
+                                    <div class="console-body">
+                                        <div class="line"><span class="cmd-prompt">&gt;</span> python pyflow.py --run</div>
+                                        <div class="line text-green">[INFO] Init web scraper...</div>
+                                        <div class="line text-green">[OK] Fetched 150 entries</div>
+                                        <div class="line text-yellow">[WARN] CSV saved at out/data.csv</div>
+                                        <div class="line text-cyan">[SYSTEM] Execution completed.</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="project-badge">Automation</span>
+                        </div>
+                        <div class="project-details">
+                            <h3>PyFlow Automation Suite</h3>
+                            <p>A library of modular Python automation scripts. Features built-in web scrapers to gather structured data, CSV sanitization pipelines, and automated system backups.</p>
+                            <div class="project-tech-tags">
+                                <span>Python</span>
+                                <span>BeautifulSoup</span>
+                                <span>Pandas</span>
+                                <span>Automation</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" class="project-link" aria-label="GitHub link">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                        <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                                    </svg>
+                                    <span>Code Source</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Mobile + Firebase app -->
+                    <div class="project-card glass-panel" data-category="flutter">
+                        <div class="project-img-container">
+                            <!-- High quality CSS Chat UI phone mock -->
+                            <div class="project-mock chatbot-mock">
+                                <div class="mock-phone">
+                                    <div class="phone-screen chatbot-screen">
+                                        <div class="phone-app-bar chat-app-bar">UniQuery Bot</div>
+                                        <div class="chat-area">
+                                            <div class="chat-msg bot">Hello! How can I help you?</div>
+                                            <div class="chat-msg user">What are your python skills?</div>
+                                            <div class="chat-msg bot typing"><span class="chat-dot"></span><span class="chat-dot"></span><span class="chat-dot"></span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="project-badge">Mobile App</span>
+                        </div>
+                        <div class="project-details">
+                            <h3>UniQuery Chatbot</h3>
+                            <p>A conversational mobile interface built with Flutter. Queries and presents structured knowledge base responses from a fast Firebase real-time database.</p>
+                            <div class="project-tech-tags">
+                                <span>Flutter</span>
+                                <span>Dart</span>
+                                <span>Firebase</span>
+                                <span>NoSQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" class="project-link" aria-label="GitHub link">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                        <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                                    </svg>
+                                    <span>Code Source</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section services-section" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I offer</span>
+                    <h2 class="section-title">Services</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="services-grid">
+                    
+                    <!-- Service 1 -->
+                    <div class="service-card glass-panel">
+                        <div class="service-icon text-cyan">
+                            <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+                                <path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/>
+                            </svg>
+                        </div>
+                        <h3>Flutter App Development</h3>
+                        <p>Designing modern, responsive interfaces and compiling robust cross-platform mobile apps for Android and iOS devices using single codebases.</p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card glass-panel">
+                        <div class="service-icon text-yellow">
+                            <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 14H4v-4h11v4zm0-5H4V9h11v4z"/>
+                            </svg>
+                        </div>
+                        <h3>Backend API Integration</h3>
+                        <p>Constructing high-performance server endpoints, implementing authentication layers, and generating REST APIs using pythonic systems like FastAPI.</p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card glass-panel">
+                        <div class="service-icon text-purple">
+                            <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+                            </svg>
+                        </div>
+                        <h3>Workflow Automation</h3>
+                        <p>Programming custom cron processes, directory managers, beautiful web scrapers, and task handlers to speed up data routines.</p>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card glass-panel">
+                        <div class="service-icon text-green">
+                            <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.4z"/>
+                            </svg>
+                        </div>
+                        <h3>Database Structuring</h3>
+                        <p>Analyzing architectures, designing entity relations, and implementing local SQL (SQLite) integrations inside mobile systems.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Start a conversation</span>
+                    <h2 class="section-title">Contact Us</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    
+                    <!-- Contact Cards info -->
+                    <div class="contact-info">
+                        <h3>Let's build something epic!</h3>
+                        <p>I am looking for internship opportunities, junior developer roles, or collaborative open-source projects. Reach out via email or any of my social profiles.</p>
+                        
+                        <div class="contact-methods">
+                            <!-- Email -->
+                            <a href="mailto:suraj@example.com" class="contact-method-card glass-panel">
+                                <div class="method-icon text-cyan">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                                    </svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>Email Me</span>
+                                    <strong>suraj@example.com</strong>
+                                </div>
+                            </a>
+
+                            <!-- LinkedIn -->
+                            <a href="https://linkedin.com" target="_blank" class="contact-method-card glass-panel">
+                                <div class="method-icon text-blue">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                    </svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>Connect on LinkedIn</span>
+                                    <strong>linkedin.com/in/suraj-dev</strong>
+                                </div>
+                            </a>
+
+                            <!-- Instagram -->
+                            <a href="https://instagram.com" target="_blank" class="contact-method-card glass-panel">
+                                <div class="method-icon text-pink">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                    </svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>Follow on Instagram</span>
+                                    <strong>instagram.com/suraj_codes</strong>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container glass-panel">
+                        <form id="portfolio-contact-form" autocomplete="off">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-name">Your Name</label>
+                                    <input type="text" id="form-name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Your Email</label>
+                                    <input type="email" id="form-email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" placeholder="Project Discussion" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" placeholder="Hey Suraj, I would love to talk about..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-gradient btn-submit" id="form-submit-btn">
+                                <span>Send Message</span>
+                                <svg class="submit-arrow" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <a href="#" class="logo">
+                    <span class="logo-bracket">&lt;</span>suraj<span class="logo-accent">.dev</span><span class="logo-bracket">/&gt;</span>
+                </a>
+                <div class="footer-quote">
+                    "Code is like humor. When you have to explain it, it's bad."
+                </div>
+            </div>
+            
+            <div class="footer-divider"></div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Suraj. Built with passion & clean code.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com" target="_blank" aria-label="GitHub">GitHub</a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Overlay -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
